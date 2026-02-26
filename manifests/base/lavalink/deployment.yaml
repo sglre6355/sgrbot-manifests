@@ -1,0 +1,37 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: lavalink
+spec:
+  selector:
+    matchLabels:
+      app: lavalink
+  template:
+    metadata:
+      labels:
+        app: lavalink
+    spec:
+      volumes:
+        - name: config
+          configMap:
+            name: lavalink
+      containers:
+        - name: lavalink
+          image: ghcr.io/lavalink-devs/lavalink:4
+          env:
+            - name: _JAVA_OPTIONS
+              value: -Xmx6G
+          envFrom:
+            - secretRef:
+                name: lavalink
+          volumeMounts:
+            - name: config
+              mountPath: /opt/Lavalink/application.yaml
+              subPath: application.yaml
+              readOnly: true
+          startupProbe:
+            tcpSocket:
+              port: 2333
+            initialDelaySeconds: 5
+            failureThreshold: 30
+            periodSeconds: 2
