@@ -18,6 +18,7 @@ spec:
       containers:
         - name: lavalink
           image: ghcr.io/lavalink-devs/lavalink:4
+          imagePullPolicy: Always
           env:
             - name: _JAVA_OPTIONS
               value: -Xmx6G
