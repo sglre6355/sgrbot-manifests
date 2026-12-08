@@ -16,7 +16,7 @@ plugins:
       - WEBEMBEDDED
   lavasrc:
     sources:
-      spotify: true
+      spotify: false
     spotify:
       # clientId: ${PLUGINS_LAVASRC_SPOTIFY_CLIENTID}
       # clientSecret: ${PLUGINS_LAVASRC_SPOTIFY_CLIENTSECRET}
