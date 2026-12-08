@@ -1,7 +1,7 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 resources:
-  - deployment.yaml
+  - sgrbot/deployment.yaml
   - lavalink/deployment.yaml
   - lavalink/service.yaml
   - yt-cipher/deployment.yaml
