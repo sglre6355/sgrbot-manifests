@@ -12,8 +12,12 @@ plugins:
     clients:
       - MUSIC
       - MWEB
+      - TVHTML5_SIMPLY
       - WEB
-      - WEBEMBEDDED
+    remoteCipher:
+      url: "http://yt-cipher:8001"
+    remotePot:
+      url: "http://webpo-generator:8080"
   lavasrc:
     sources:
       spotify: false

@@ -4,6 +4,10 @@ resources:
   - deployment.yaml
   - lavalink/deployment.yaml
   - lavalink/service.yaml
+  - yt-cipher/deployment.yaml
+  - yt-cipher/service.yaml
+  - webpo-generator/deployment.yaml
+  - webpo-generator/service.yaml
 configMapGenerator:
   - name: lavalink
     files:

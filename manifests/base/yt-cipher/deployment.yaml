@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: yt-cipher
+spec:
+  selector:
+    matchLabels:
+      app: yt-cipher
+  template:
+    metadata:
+      labels:
+        app: yt-cipher
+    spec:
+      containers:
+        - name: yt-cipher
+          image: ghcr.io/kikkia/yt-cipher:master
+          ports:
+            - containerPort: 8001

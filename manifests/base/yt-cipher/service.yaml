@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: yt-cipher
+spec:
+  selector:
+    app: yt-cipher
+  ports:
+    - port: 8001

@@ -1,0 +1,18 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: webpo-generator
+spec:
+  selector:
+    matchLabels:
+      app: webpo-generator
+  template:
+    metadata:
+      labels:
+        app: webpo-generator
+    spec:
+      containers:
+        - name: webpo-generator
+          image: ghcr.io/ashton045/webpo-generator:latest
+          ports:
+            - containerPort: 8080
